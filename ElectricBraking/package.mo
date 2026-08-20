@@ -5,7 +5,7 @@ package ElectricBraking "Electric braking using electric machines"
 
   annotation (version="1.0.0",
     versionDate="2025-04-06",
-    uses(Modelica(version="4.0.0")),
+    uses(Modelica(version="4.1.0")),
     preferredView="info",
     Documentation(info="<html>
 <p>

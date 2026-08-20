@@ -13,12 +13,12 @@ model EddyCurrentBraking "EddyCurrent brake"
     TRef=293.15,
     alpha20(displayUnit="1/K") = Modelica.Electrical.Machines.Thermal.Constants.alpha20Copper,
     useHeatPort=true)
-    annotation (Placement(transformation(extent={{-10,-20},{10,0}})));
+    annotation (Placement(transformation(extent={{-30,-20},{-10,0}})));
 equation
   connect(eddyCurrentForce.heatPort, heatFlowSensor.port_a) annotation (Line(
-        points={{-10,-20},{-10,-30},{-40,-30},{-40,-40}}, color={191,0,0}));
+        points={{-30,-20},{-30,-30},{-60,-30},{-60,-40}}, color={191,0,0}));
   connect(eddyCurrentForce.flange, massLoad.flange_a)
-    annotation (Line(points={{10,-10},{50,-10}}, color={0,127,0}));
+    annotation (Line(points={{-10,-10},{30,-10}},color={0,127,0}));
   annotation (experiment(
       StopTime=10,
       Interval=1e-04,
