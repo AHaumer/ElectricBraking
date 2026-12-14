@@ -3,8 +3,8 @@ package ElectricBraking "Electric braking using electric machines"
   extends Modelica.Icons.Package;
   import Modelica.Units.SI;
 
-  annotation (version="1.0.1",
-    versionDate="2026-12-14",
+  annotation (version="1.x.x dev",
+    versionDate="2026-xx-xx",
     uses(Modelica(version="4.1.0")),
     preferredView="info",
     Documentation(info="<html>
