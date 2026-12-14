@@ -1,0 +1,4 @@
+Time
+speedSensor.w
+heatCapacitor.T
+integrator.y
